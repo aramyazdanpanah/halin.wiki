@@ -1,4 +1,4 @@
-# autentication
+# DoAutentication
 type : request  
 repleis:
 ```
@@ -13,7 +13,7 @@ repleis:
 {"ApiVersion" : "v1",
  "RequestID" : 125422,
  "SessKey" : null,
- "Verb" : "Authentication",
+ "Verb" : "DoAuthentication",
  "Params" : {
           "UserID" : 123456,
           "Token" : "--Token--"}
