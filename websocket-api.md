@@ -1,5 +1,5 @@
 # autentication
-`json
+```json
 {"ApiVersion" : "v1",
  "Request" : 125422,
  "Verb" : Authentication,
@@ -7,4 +7,4 @@
           "UserID" : 123456,
           "Token" : "--Token--"}
 }
-`
+```
