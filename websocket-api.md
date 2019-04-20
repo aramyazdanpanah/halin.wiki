@@ -1,5 +1,5 @@
 # autentication
-type : request < br/>
+type : request  
 repleis:
 ```
 | Success  | Errors           |
