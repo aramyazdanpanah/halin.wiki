@@ -88,7 +88,7 @@ repleis:
  "SessKey" : "--SessKey--",
  "Verb" : "SubscribeOnSession",
  "Params" : {
-           "SessID" : 123456
+           "SessionID" : 123456
           }
 }
 ```
