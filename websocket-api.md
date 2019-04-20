@@ -1,10 +1,22 @@
 # autentication
+type : request
+repleis:
+```
+| Success  | Errors           |
+------------------------------
+| Done     | InvalidParams    |
+|          | MalformedRequest |
+|          | InvalidUser      |
+```
+
 ```json
 {"ApiVersion" : "v1",
- "Request" : 125422,
+ "RequestID" : 125422,
  "Verb" : "Authentication",
  "Params" : {
           "UserID" : 123456,
           "Token" : "--Token--"}
 }
 ```
+
+# GetActiveStream
