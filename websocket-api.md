@@ -182,7 +182,7 @@ Note: RequestID in Signal = null
  "Verb" : "OnlineStats",
  "Params" : {
            "SessionID" : 123456,
-           "onlineViewr" : 12,
+           "onlineViewer" : 12,
            "Like" : 18,
            "Dislike" : 16
           }
